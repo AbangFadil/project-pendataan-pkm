@@ -36,8 +36,6 @@ Membantu pengembangan Controller pada Laravel.
 
 Membantu pengelolaan Model untuk menghubungkan aplikasi dengan database.
 
-Mengimplementasikan operasi CRUD.
-
 Mengelola proses pengolahan data menggunakan MySQL.
 
 Proyek ini merupakan hasil pengembangan kelompok untuk memenuhi tugas perkuliahan.
